@@ -1,7 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
 * {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
 }
 
 .bg {
@@ -10,7 +13,7 @@
 
 .center{
     margin: 0 auto;
-    width: 75%;
+    width: 80%;
 }
 
 .header {
@@ -74,20 +77,21 @@
 
 }
 
-.cat {
+.cat-img {
     display: flex;
     justify-content: center;
     align-items: center;
     flex: 1 1 auto;
 }
 
-.cat img {
+.cat-img img {
     width: 500px;
     height: 250px;
 }
 
 .info {
     display: flex;
+    flex: 1 0 auto;
     flex-direction: column;
     justify-content: center;
     align-items: center;
@@ -102,7 +106,8 @@
 
 .card-group{
     display: flex;
-    justify-content: space-between;
+    flex: 1 0 auto;
+    justify-content: space-around;
     margin-bottom: 50px;   
 }
 
@@ -113,6 +118,7 @@
 
 .card-img {
     display: flex;
+    flex: 1 0 auto;
     justify-content: center;
     align-items: center;
     height: 150px;
@@ -120,3 +126,63 @@
     border: 5px solid blue;
     border-radius: 8px;
 }
+
+.qoute  {
+    background-color: #E5E7EB;
+    padding: 50px 0;
+}
+
+.qoute-box {
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
+.qoute-text {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.author {
+    align-self: flex-end;
+    font-weight: 900;
+    font-size: 25px;
+}
+
+.cat {
+    background-color: #3882F6;
+    display: flex;
+    margin: 80px;
+    padding-inline: 80px;
+    padding-block: 30px;
+    border-radius: 8px;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.cat-info {
+    color: white;
+}
+
+.cat button {
+    width: 100px;
+    height: 30px;
+    background-color: #3882F6;
+    color: #f6f7f8;
+    font-weight: 900;
+    border: 2px solid white;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-left: -200px;
+}
+
+.footer {
+    background-color: #1F2937;
+    color: #f6f7f8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+}
+
